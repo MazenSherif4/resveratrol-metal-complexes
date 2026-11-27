@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24605903.svg)](https://doi.org/10.5281/zenodo.24605903)
+
 # Resveratrol hemisuccinate Zn(II) and Cu(II) complexes — *in silico* companion
 
 Computational materials supporting:

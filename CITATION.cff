@@ -7,6 +7,7 @@ authors:
     affiliation: "Egypt-Japan University of Science and Technology (E-JUST)"
 repository-code: "https://github.com/MazenSherif4/resveratrol-metal-complexes"
 license: MIT
+doi: "10.5281/zenodo.24605903"
 preferred-citation:
   type: article
   title: "Green synthesis and metal-dependent bioactivity of resveratrol hemisuccinate Zn(II) and Cu(II) complexes"
