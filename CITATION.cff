@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated article."
+title: "Resveratrol hemisuccinate Zn(II) and Cu(II) complexes — in silico companion"
+authors:
+  - family-names: "Sherif"
+    given-names: "Mazen"
+    affiliation: "Egypt-Japan University of Science and Technology (E-JUST)"
+repository-code: "https://github.com/MazenSherif4/resveratrol-metal-complexes"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Green synthesis and metal-dependent bioactivity of resveratrol hemisuccinate Zn(II) and Cu(II) complexes"
+  journal: "RSC Advances"
+  year: 2026
+  doi: "10.1039/D6RA08479F"
+  authors:
+    - family-names: "Haiba"
+      given-names: "Nesreen S."
+    - family-names: "Osman"
+      given-names: "Heba A."
+    - family-names: "Refaat"
+      given-names: "Mohamed"
+    - family-names: "Kenawy"
+      given-names: "Marwa Y."
+    - family-names: "Nasr"
+      given-names: "Samah A."
+    - family-names: "Sobhy"
+      given-names: "Ahmed A."
+    - family-names: "Sherif"
+      given-names: "Mazen"
+    - family-names: "Salem"
+      given-names: "Nahed M. H."
+    - family-names: "Khattab"
+      given-names: "Sherine N."
+    - family-names: "Ghareeb"
+      given-names: "Doaa A."
